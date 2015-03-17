@@ -6,6 +6,38 @@ Ayaskant's Blog
 
 <span id="BlogContent"><div class="item_head">
 <span class="item_head_span">
+<span class="item_date_span">Monday, March 09, 2015</span>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<span class="item_time_span">2:41:28 PM</span>
+</span>
+</div>
+<div class="item_body">
+<h3>Node.JS and mongoose experiments</h3>
+
+<p>
+    MongoDB was very different compared to relational DB like MySQL. The concept of no structure was new and thus there was some difficulty initially.
+    But the ease of use became apparent along with the progress of experiments. Usage of mongoose along with MongoDB was very easy and provision of asynchronous calls is a huge feature in itself.
+</p>
+
+<ol>
+    <li>
+        MongoDB fetch data
+    </li>
+    <li>
+        Persist data into mongoDB and get latest data using mongoose.
+    </li>
+    <li>
+        Delete data using mongoose.
+    </li>
+    <li>
+        Update data using mongoose
+    </li>
+    <li>
+        Search for users based on partial username.
+    </li>
+</ol></div>
+<div class="item_head">
+<span class="item_head_span">
 <span class="item_date_span">Sunday, March 08, 2015</span>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 <span class="item_time_span">6:53:48 AM</span>
