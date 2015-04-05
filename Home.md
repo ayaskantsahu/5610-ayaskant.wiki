@@ -6,13 +6,65 @@ Ayaskant's Blog
 
 <span id="BlogContent"><div class="item_head">
 <span class="item_head_span">
+<span class="item_date_span">Sunday, April 05, 2015</span>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<span class="item_time_span">12:24:23 PM</span>
+</span>
+</div>
+<div class="item_body">
+<h3>Project based experiments</h3>
+
+<p>
+    Finally its project time!! Time to integrate all the technologies i have learnt. Am trying to build a responsibility allocation tool for snell library help desk staff. I will be using HTML 5, CSS 3, Angular JS, Passport JS, Express Js, Mongoose, MongoDB and node-rest-client 
+</p>
+
+<ol>
+    <li>
+        I started the project by making a design which will make the website look nice. Used bootstrapto ensure that it is responsive.
+    </li>
+    <li>
+        I decided upon the data model and databse schema after that. used mongoose to create the data model on nodejs.
+    </li>
+    <li>
+        The various routes were created for frontend routing on angular js
+    </li>
+    <li>
+        Using node-rest-client and express.js, I was able to call the webservice and provide data to the browser. UI is pending for this.
+    </li>
+    <li>
+        I was able to write a logic to search JSON data for a specific staff and return a list of all possible matches to the browser. The UI is pending.
+    </li>
+    
+</ol></div>
+<div class="item_head">
+<span class="item_head_span">
+<span class="item_date_span">Sunday, March 29, 2015</span>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<span class="item_time_span">11:00:08 PM</span>
+</span>
+</div>
+<div class="item_body">
+<h3>Passport.js experiment</h3>
+
+<p>
+    Passport.js was very useful for authentication and session management. It provided all the features a framework for authentication should provide.
+</p>
+
+<ol>
+    <li>
+        The demonstration included login logout, signout and redirection.
+    </li>
+    
+</ol></div>
+<div class="item_head">
+<span class="item_head_span">
 <span class="item_date_span">Monday, March 09, 2015</span>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 <span class="item_time_span">2:41:28 PM</span>
 </span>
 </div>
 <div class="item_body">
-<h3>Node.JS and mongoose experiments</h3>
+<h3>Node.JS experiments</h3>
 
 <p>
     MongoDB was very different compared to relational DB like MySQL. The concept of no structure was new and thus there was some difficulty initially.
@@ -96,134 +148,6 @@ Ayaskant's Blog
     </li>
     <li>
         AngularJS-UI google maps
-    </li>
-</ol></div>
-<div class="item_head">
-<span class="item_head_span">
-<span class="item_date_span">Sunday, February 15, 2015</span>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<span class="item_time_span">7:47:18 AM</span>
-</span>
-</div>
-<div class="item_body">
-<h3>AngularJS experiments</h3>
-
-<p>
-    AngularJS has come across a very different framework. Unlike jquery which was a library, angular has its own patterns and rules which a developer must understand and use. This took significant time to understand and implement
-</p>
-
-<ol>
-    <li>
-        Data binding with angularJS - This included implementation of tables with angular JS as well.
-    </li>
-    <li>
-        Search using AngularJS filters
-    </li>
-    <li>
-        Search using $http and JSON response.
-    </li>
-    <li>
-        AngularJS form field validations example.
-    </li>
-    <li>
-        AngularJS-UI google maps 
-    </li>
-</ol></div>
-<div class="item_head">
-<span class="item_head_span">
-<span class="item_date_span">Tuesday, February 10, 2015</span>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<span class="item_time_span">5:29:39 PM</span>
-</span>
-</div>
-<div class="item_body">
-<h3>jQuery Experiments</h3>
-
-<p>
-    Week 3 was spent learning the most popular library available for web UI - jQuery. The APIs were found to be easy to use and the documentation available on the web was extensive. 
-    Apart from the goodness of the core library, the jQuery-UI extension provides a rich set of UI controls which are very useful and easy to code with jQuery.
-    My experiments are as follows.
-</p>
-
-<ol>
-    <li>
-        jQueryUi - Drag and Drop
-    </li>
-    <li>
-        jQueryUi - Sortable elements
-    </li>
-    <li>
-        jQuery effect() method
-    </li>
-    <li>
-        jQuery animate() method
-    </li>
-    <li>
-        jQuery slideshow
-    </li>
-</ol></div>
-<div class="item_head">
-<span class="item_head_span">
-<span class="item_date_span">Tuesday, February 10, 2015</span>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<span class="item_time_span">5:29:39 PM</span>
-</span>
-</div>
-<div class="item_body">
-<h3>CSS 3 Experiments</h3>
-
-<p>
-    After learning HTML 5, I started with CSS 3. The new features of animations and transitions were specially fancy and they can open up a new era of rich visual experience using web technologies.
-    My experiments are listed as follows.
-</p>
-
-<ol>
-    <li>
-        CSS 3 borders
-    </li>
-    <li>
-        2D and 3D animations.
-    </li>
-    <li>
-        Transitions
-    </li>
-    <li>
-        Responsive layout with media queries (table)
-    </li>
-    <li>
-        Background image and resize.
-    </li>
-</ol></div>
-<div class="item_head">
-<span class="item_head_span">
-<span class="item_date_span">Tuesday, February 10, 2015</span>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<span class="item_time_span">5:29:39 PM</span>
-</span>
-</div>
-<div class="item_body">
-<h3>HTML 5 Experiemnts</h3>
-
-<p>
-    I started learning basic HTML 5 ans implemented a few basic features as experiments. I picked the funky looking features and implemented them.
-    These experiments are listed as following.
-</p>
-
-<ol>
-    <li>
-        Form input and localstorage
-    </li>
-    <li>
-        Drag and drop
-    </li>
-    <li>
-        Audio and Video tags
-    </li>
-    <li>
-        Geolocation
-    </li>
-    <li>
-        Canvas
     </li>
 </ol></div>
 </span>
