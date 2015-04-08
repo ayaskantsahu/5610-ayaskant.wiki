@@ -6,6 +6,38 @@ Ayaskant's Blog
 
 <span id="BlogContent"><div class="item_head">
 <span class="item_head_span">
+<span class="item_date_span">Wednesday, April 08, 2015</span>
+&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+<span class="item_time_span">11:20:54 AM</span>
+</span>
+</div>
+<div class="item_body">
+<h3>Project based experiments - part 2</h3>
+
+<p>
+   After setting up the basic infrastructure, I made some progress in building the features. I started making basic UI on top of services created previous week. Though these features are not polished yet, they are minimally functional and usable at this point of time.
+</p>
+
+<ol>
+    <li>
+        Added feature of assigning roles to staff on a specific shift. The data was fetched from 3rd party API call.
+    </li>
+    <li>
+        The feature of dispaying these data from 3rd party API to help user assign a role to a specific staff was implemented.
+    </li>
+    <li>
+        The assigned role is then saved into MongoDB for further analysis. Mongoose ODM was used for the same.
+    </li>
+    <li>
+        Feature of searching user based on their partial names was implemented. This bootstrap-anguar plugin was very easy to use, thanks to the documentation.
+    </li>
+    <li>
+        Previously built authentication was integrated into the project. Log out feature is still pending.
+    </li>
+    
+</ol></div>
+<div class="item_head">
+<span class="item_head_span">
 <span class="item_date_span">Sunday, April 05, 2015</span>
 &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
 <span class="item_time_span">12:24:23 PM</span>
@@ -117,37 +149,6 @@ Ayaskant's Blog
     </li>
     <li>
         Server side templating with Jade
-    </li>
-</ol></div>
-<div class="item_head">
-<span class="item_head_span">
-<span class="item_date_span">Sunday, February 22, 2015</span>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-<span class="item_time_span">6:36:33 AM</span>
-</span>
-</div>
-<div class="item_body">
-<h3>AngularJS experiments</h3>
-
-<p>
-    AngularJS can be a complete framework on the UI side with features like routing, services and dependency injection integrated into it
-</p>
-
-<ol>
-    <li>
-        AngularSJ Routing
-    </li>
-    <li>
-        A sample service and dependency injection was done to demonstrate login feature
-    </li>
-    <li>
-        Login feature was improved by using $cookieStorage module
-    </li>
-    <li>
-        More features were added and data sharing was achived betweendifferent controllers. Child controllers were spawned under a parent controller as well.
-    </li>
-    <li>
-        AngularJS-UI google maps
     </li>
 </ol></div>
 </span>
